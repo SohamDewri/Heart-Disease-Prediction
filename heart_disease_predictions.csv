@@ -1,0 +1,921 @@
+Patient_ID,CSV_Row_Number,Actual_Label_In_Dataset,Predicted_Label,Predicted_Probability_Percent,Prediction_Result,Dataset_Split,Model_Used
+1,1,No disease,No disease,30.85,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+2,2,Disease,Disease,99.5,Likely to have heart disease,Held-out test row,Logistic Regression
+3,3,Disease,Disease,99.28,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+4,4,No disease,No disease,33.01,Unlikely to have heart disease,Held-out test row,Logistic Regression
+5,5,No disease,No disease,8.51,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+6,6,No disease,No disease,16.66,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+7,7,Disease,Disease,92.32,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+8,8,No disease,No disease,20.58,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+9,9,Disease,Disease,84.65,Likely to have heart disease,Held-out test row,Logistic Regression
+10,10,Disease,Disease,95.37,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+11,11,No disease,No disease,28.52,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+12,12,No disease,No disease,13.51,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+13,13,Disease,Disease,65.17,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+14,14,No disease,No disease,13.72,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+15,15,No disease,No disease,26.22,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+16,16,No disease,No disease,22.48,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+17,17,Disease,No disease,35.06,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+18,18,No disease,No disease,34.64,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+19,19,No disease,No disease,3.4,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+20,20,No disease,No disease,13.89,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+21,21,No disease,Disease,50.7,Likely to have heart disease,Held-out test row,Logistic Regression
+22,22,No disease,No disease,4.74,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+23,23,Disease,No disease,35.28,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+24,24,Disease,Disease,90.12,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+25,25,Disease,Disease,99.16,Likely to have heart disease,Held-out test row,Logistic Regression
+26,26,No disease,No disease,8.2,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+27,27,No disease,No disease,2.06,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+28,28,No disease,No disease,23.99,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+29,29,No disease,No disease,30.83,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+30,30,Disease,Disease,88.73,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+31,31,No disease,No disease,43.45,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+32,32,Disease,Disease,97.41,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+33,33,Disease,No disease,8.91,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+34,34,No disease,No disease,45.63,Unlikely to have heart disease,Held-out test row,Logistic Regression
+35,35,No disease,No disease,20.4,Unlikely to have heart disease,Held-out test row,Logistic Regression
+36,36,No disease,No disease,15.81,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+37,37,Disease,Disease,91.28,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+38,38,Disease,Disease,85.89,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+39,39,Disease,Disease,90.98,Likely to have heart disease,Held-out test row,Logistic Regression
+40,40,No disease,Disease,59.02,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+41,41,Disease,Disease,96.33,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+42,42,No disease,No disease,31.41,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+43,43,No disease,No disease,46.65,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+44,44,No disease,No disease,28.67,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+45,45,Disease,No disease,7.44,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+46,46,Disease,Disease,71.64,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+47,47,No disease,No disease,16.98,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+48,48,Disease,Disease,78.15,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+49,49,No disease,No disease,14.82,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+50,50,No disease,No disease,35.22,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+51,51,No disease,No disease,10.03,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+52,52,No disease,No disease,49.23,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+53,53,Disease,No disease,38.82,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+54,54,No disease,No disease,10.54,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+55,55,Disease,Disease,91.99,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+56,56,Disease,Disease,96.85,Likely to have heart disease,Held-out test row,Logistic Regression
+57,57,Disease,No disease,45.33,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+58,58,Disease,No disease,29.65,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+59,59,No disease,No disease,41.92,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+60,60,No disease,Disease,66.86,Likely to have heart disease,Held-out test row,Logistic Regression
+61,61,Disease,Disease,50.24,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+62,62,No disease,No disease,31,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+63,63,Disease,Disease,99.67,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+64,64,No disease,No disease,2.97,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+65,65,Disease,Disease,86.9,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+66,66,Disease,Disease,99.11,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+67,67,Disease,Disease,51.06,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+68,68,No disease,No disease,31.22,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+69,69,Disease,Disease,95.38,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+70,70,Disease,No disease,47.61,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+71,71,No disease,No disease,6.95,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+72,72,Disease,Disease,89.99,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+73,73,Disease,Disease,98.87,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+74,74,Disease,Disease,73.78,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+75,75,Disease,No disease,39.31,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+76,76,No disease,No disease,6.03,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+77,77,Disease,Disease,97.2,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+78,78,No disease,No disease,19.48,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+79,79,No disease,No disease,15.64,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+80,80,Disease,Disease,82.17,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+81,81,No disease,Disease,84.15,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+82,82,No disease,No disease,14.97,Unlikely to have heart disease,Held-out test row,Logistic Regression
+83,83,No disease,No disease,4.97,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+84,84,Disease,Disease,79.98,Likely to have heart disease,Held-out test row,Logistic Regression
+85,85,No disease,No disease,9.76,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+86,86,No disease,No disease,7.27,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+87,87,No disease,No disease,9.13,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+88,88,No disease,No disease,5.95,Unlikely to have heart disease,Held-out test row,Logistic Regression
+89,89,No disease,No disease,9.59,Unlikely to have heart disease,Held-out test row,Logistic Regression
+90,90,No disease,No disease,4.59,Unlikely to have heart disease,Held-out test row,Logistic Regression
+91,91,No disease,No disease,35.29,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+92,92,Disease,Disease,99.76,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+93,93,No disease,Disease,95.64,Likely to have heart disease,Held-out test row,Logistic Regression
+94,94,No disease,No disease,4.42,Unlikely to have heart disease,Held-out test row,Logistic Regression
+95,95,No disease,No disease,3.77,Unlikely to have heart disease,Held-out test row,Logistic Regression
+96,96,Disease,Disease,79.23,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+97,97,Disease,Disease,93.47,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+98,98,Disease,Disease,90.66,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+99,99,No disease,No disease,46.23,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+100,100,No disease,No disease,17.04,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+101,101,No disease,No disease,14.17,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+102,102,No disease,No disease,4.05,Unlikely to have heart disease,Held-out test row,Logistic Regression
+103,103,No disease,No disease,21.5,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+104,104,No disease,No disease,19.34,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+105,105,Disease,Disease,95.52,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+106,106,No disease,No disease,16.1,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+107,107,Disease,Disease,85.85,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+108,108,Disease,Disease,52.2,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+109,109,Disease,Disease,97.84,Likely to have heart disease,Held-out test row,Logistic Regression
+110,110,Disease,No disease,48.06,Unlikely to have heart disease,Held-out test row,Logistic Regression
+111,111,Disease,Disease,57.63,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+112,112,Disease,Disease,91.61,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+113,113,No disease,No disease,4,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+114,114,Disease,Disease,75.05,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+115,115,Disease,No disease,46.01,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+116,116,No disease,No disease,13.37,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+117,117,No disease,No disease,14.67,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+118,118,No disease,No disease,10.54,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+119,119,Disease,Disease,99.47,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+120,120,Disease,Disease,93.83,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+121,121,Disease,Disease,94.73,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+122,122,Disease,Disease,97.7,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+123,123,No disease,No disease,42.85,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+124,124,Disease,Disease,98.81,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+125,125,Disease,No disease,41.6,Unlikely to have heart disease,Held-out test row,Logistic Regression
+126,126,No disease,No disease,7.11,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+127,127,Disease,Disease,99.35,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+128,128,Disease,Disease,96.8,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+129,129,No disease,No disease,10.47,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+130,130,No disease,No disease,9.75,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+131,131,No disease,No disease,22.87,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+132,132,No disease,Disease,56.73,Likely to have heart disease,Held-out test row,Logistic Regression
+133,133,No disease,No disease,7.08,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+134,134,No disease,No disease,40.83,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+135,135,No disease,No disease,3.44,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+136,136,No disease,No disease,14.12,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+137,137,Disease,Disease,96.14,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+138,138,Disease,Disease,82.04,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+139,139,Disease,Disease,80.09,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+140,140,No disease,No disease,34.74,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+141,141,No disease,No disease,38.43,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+142,142,Disease,No disease,16.26,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+143,143,No disease,No disease,14.28,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+144,144,Disease,Disease,68.76,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+145,145,No disease,Disease,50.68,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+146,146,Disease,No disease,7.37,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+147,147,Disease,Disease,98.55,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+148,148,No disease,No disease,4.94,Unlikely to have heart disease,Held-out test row,Logistic Regression
+149,149,No disease,No disease,9.84,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+150,150,No disease,No disease,6.95,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+151,151,No disease,No disease,17.77,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+152,152,No disease,No disease,13.99,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+153,153,No disease,No disease,7.07,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+154,154,Disease,Disease,92.25,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+155,155,Disease,Disease,97.37,Likely to have heart disease,Held-out test row,Logistic Regression
+156,156,Disease,Disease,98.74,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+157,157,Disease,Disease,69.22,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+158,158,Disease,Disease,78.73,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+159,159,Disease,Disease,91.31,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+160,160,No disease,Disease,50.37,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+161,161,No disease,No disease,21.83,Unlikely to have heart disease,Held-out test row,Logistic Regression
+162,162,Disease,Disease,97.41,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+163,163,No disease,No disease,8.53,Unlikely to have heart disease,Held-out test row,Logistic Regression
+164,164,No disease,No disease,22.84,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+165,165,No disease,No disease,44.83,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+166,166,No disease,Disease,60.32,Likely to have heart disease,Held-out test row,Logistic Regression
+167,167,No disease,No disease,8.6,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+168,168,No disease,No disease,40.26,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+169,169,Disease,No disease,48.35,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+170,170,No disease,No disease,7.69,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+171,171,Disease,Disease,95.95,Likely to have heart disease,Held-out test row,Logistic Regression
+172,172,No disease,Disease,75,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+173,173,Disease,No disease,38.28,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+174,174,No disease,No disease,16.3,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+175,175,Disease,Disease,93.1,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+176,176,Disease,Disease,96.13,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+177,177,No disease,Disease,94.42,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+178,178,Disease,Disease,94.37,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+179,179,No disease,No disease,32.79,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+180,180,No disease,Disease,77.91,Likely to have heart disease,Held-out test row,Logistic Regression
+181,181,Disease,No disease,37.19,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+182,182,Disease,Disease,92.32,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+183,183,No disease,No disease,40.63,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+184,184,No disease,Disease,71.87,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+185,185,Disease,No disease,9.91,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+186,186,No disease,No disease,38.18,Unlikely to have heart disease,Held-out test row,Logistic Regression
+187,187,No disease,No disease,20.11,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+188,188,Disease,Disease,96.7,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+189,189,Disease,No disease,44.55,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+190,190,Disease,Disease,96.99,Likely to have heart disease,Held-out test row,Logistic Regression
+191,191,No disease,No disease,9.03,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+192,192,Disease,Disease,99.83,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+193,193,Disease,Disease,72.03,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+194,194,Disease,Disease,95.59,Likely to have heart disease,Held-out test row,Logistic Regression
+195,195,No disease,No disease,19.27,Unlikely to have heart disease,Held-out test row,Logistic Regression
+196,196,Disease,Disease,96.34,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+197,197,No disease,No disease,45.95,Unlikely to have heart disease,Held-out test row,Logistic Regression
+198,198,No disease,No disease,30.69,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+199,199,No disease,No disease,7.24,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+200,200,Disease,No disease,10.76,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+201,201,No disease,No disease,7.37,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+202,202,No disease,No disease,27.83,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+203,203,No disease,Disease,50.75,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+204,204,No disease,No disease,7.49,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+205,205,No disease,No disease,24.62,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+206,206,Disease,Disease,98.04,Likely to have heart disease,Held-out test row,Logistic Regression
+207,207,Disease,Disease,99.24,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+208,208,Disease,Disease,84.35,Likely to have heart disease,Held-out test row,Logistic Regression
+209,209,No disease,No disease,14.03,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+210,210,Disease,Disease,51.48,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+211,211,No disease,No disease,1.98,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+212,212,Disease,Disease,59.91,Likely to have heart disease,Held-out test row,Logistic Regression
+213,213,No disease,No disease,23.42,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+214,214,Disease,Disease,95.32,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+215,215,Disease,No disease,42.4,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+216,216,No disease,No disease,29.72,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+217,217,No disease,No disease,3.63,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+218,218,No disease,No disease,28.53,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+219,219,No disease,Disease,82.54,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+220,220,No disease,No disease,20.47,Unlikely to have heart disease,Held-out test row,Logistic Regression
+221,221,No disease,No disease,6.01,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+222,222,No disease,No disease,2.68,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+223,223,No disease,No disease,1.69,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+224,224,Disease,Disease,98.77,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+225,225,Disease,Disease,88.59,Likely to have heart disease,Held-out test row,Logistic Regression
+226,226,No disease,No disease,3.42,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+227,227,No disease,No disease,22.71,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+228,228,No disease,No disease,10.53,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+229,229,Disease,Disease,87.38,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+230,230,Disease,Disease,84.83,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+231,231,No disease,No disease,4.96,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+232,232,Disease,Disease,75.34,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+233,233,Disease,Disease,89.11,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+234,234,No disease,Disease,57.86,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+235,235,No disease,No disease,11.55,Unlikely to have heart disease,Held-out test row,Logistic Regression
+236,236,Disease,Disease,98.84,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+237,237,Disease,Disease,92.92,Likely to have heart disease,Held-out test row,Logistic Regression
+238,238,Disease,No disease,40.76,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+239,239,No disease,No disease,5.3,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+240,240,No disease,No disease,8.78,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+241,241,No disease,No disease,10.6,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+242,242,No disease,No disease,2.97,Unlikely to have heart disease,Held-out test row,Logistic Regression
+243,243,No disease,No disease,6.5,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+244,244,Disease,Disease,80.08,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+245,245,No disease,No disease,9.71,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+246,246,Disease,Disease,66.14,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+247,247,Disease,Disease,57.76,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+248,248,Disease,Disease,87.72,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+249,249,Disease,Disease,86.57,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+250,250,No disease,No disease,27.75,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+251,251,No disease,Disease,69.89,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+252,252,Disease,Disease,91.97,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+253,253,No disease,Disease,92.78,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+254,254,No disease,No disease,3.71,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+255,255,No disease,No disease,23.08,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+256,256,No disease,No disease,2.8,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+257,257,No disease,Disease,59.31,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+258,258,No disease,No disease,16.92,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+259,259,No disease,No disease,26.9,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+260,260,Disease,No disease,26.57,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+261,261,No disease,No disease,11.18,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+262,262,Disease,No disease,41.66,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+263,263,No disease,No disease,3.4,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+264,264,No disease,No disease,6.55,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+265,265,Disease,Disease,98.29,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+266,266,Disease,Disease,61.58,Likely to have heart disease,Held-out test row,Logistic Regression
+267,267,Disease,Disease,72.27,Likely to have heart disease,Held-out test row,Logistic Regression
+268,268,Disease,Disease,59.8,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+269,269,Disease,No disease,23.33,Unlikely to have heart disease,Held-out test row,Logistic Regression
+270,270,No disease,No disease,9.23,Unlikely to have heart disease,Held-out test row,Logistic Regression
+271,271,Disease,Disease,95.83,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+272,272,No disease,Disease,56.37,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+273,273,Disease,Disease,97.95,Likely to have heart disease,Held-out test row,Logistic Regression
+274,274,No disease,No disease,39.9,Unlikely to have heart disease,Held-out test row,Logistic Regression
+275,275,Disease,Disease,51.79,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+276,276,No disease,No disease,25.26,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+277,277,No disease,No disease,17.05,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+278,278,No disease,No disease,3.52,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+279,279,Disease,No disease,41.19,Unlikely to have heart disease,Held-out test row,Logistic Regression
+280,280,No disease,No disease,21.08,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+281,281,Disease,Disease,95.63,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+282,282,No disease,No disease,6.14,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+283,283,Disease,Disease,87.4,Likely to have heart disease,Held-out test row,Logistic Regression
+284,284,No disease,No disease,9.23,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+285,285,Disease,Disease,65.94,Likely to have heart disease,Held-out test row,Logistic Regression
+286,286,Disease,Disease,98.52,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+287,287,Disease,Disease,95.78,Likely to have heart disease,Held-out test row,Logistic Regression
+288,288,No disease,No disease,35.87,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+289,289,No disease,No disease,24.43,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+290,290,No disease,No disease,19.48,Unlikely to have heart disease,Held-out test row,Logistic Regression
+291,291,Disease,No disease,39.7,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+292,292,No disease,No disease,6.45,Unlikely to have heart disease,Held-out test row,Logistic Regression
+293,293,Disease,Disease,80.98,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+294,294,Disease,Disease,99.54,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+295,295,Disease,No disease,38.98,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+296,296,No disease,No disease,10.5,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+297,297,Disease,Disease,94.81,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+298,298,Disease,Disease,52.49,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+299,299,Disease,No disease,17.35,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+300,300,Disease,Disease,98.81,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+301,301,Disease,Disease,96.22,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+302,302,Disease,No disease,18.54,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+303,303,No disease,No disease,7.16,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+304,304,No disease,No disease,12.77,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+305,305,No disease,No disease,15.21,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+306,306,No disease,No disease,16.19,Unlikely to have heart disease,Held-out test row,Logistic Regression
+307,307,No disease,No disease,1.44,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+308,308,No disease,No disease,5.39,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+309,309,No disease,No disease,5.9,Unlikely to have heart disease,Held-out test row,Logistic Regression
+310,310,No disease,No disease,12.79,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+311,311,No disease,No disease,16.76,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+312,312,No disease,No disease,7.01,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+313,313,No disease,No disease,6.11,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+314,314,No disease,No disease,17.3,Unlikely to have heart disease,Held-out test row,Logistic Regression
+315,315,No disease,No disease,17.39,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+316,316,No disease,No disease,2.06,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+317,317,No disease,No disease,15.13,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+318,318,No disease,No disease,13.33,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+319,319,No disease,No disease,17.35,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+320,320,No disease,No disease,17.67,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+321,321,No disease,No disease,10.2,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+322,322,No disease,No disease,10.93,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+323,323,No disease,No disease,14.74,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+324,324,No disease,No disease,8.46,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+325,325,No disease,No disease,5.73,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+326,326,No disease,No disease,9.32,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+327,327,No disease,No disease,25.54,Unlikely to have heart disease,Held-out test row,Logistic Regression
+328,328,No disease,No disease,15.19,Unlikely to have heart disease,Held-out test row,Logistic Regression
+329,329,No disease,No disease,25.67,Unlikely to have heart disease,Held-out test row,Logistic Regression
+330,330,No disease,No disease,23.39,Unlikely to have heart disease,Held-out test row,Logistic Regression
+331,331,No disease,No disease,8.34,Unlikely to have heart disease,Held-out test row,Logistic Regression
+332,332,No disease,No disease,18.81,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+333,333,No disease,No disease,15.44,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+334,334,No disease,No disease,3.41,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+335,335,No disease,No disease,34.27,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+336,336,No disease,Disease,57.81,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+337,337,No disease,No disease,22.98,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+338,338,No disease,No disease,28.19,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+339,339,No disease,No disease,38.3,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+340,340,No disease,No disease,8.18,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+341,341,No disease,No disease,22.8,Unlikely to have heart disease,Held-out test row,Logistic Regression
+342,342,No disease,No disease,30.09,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+343,343,No disease,No disease,28.52,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+344,344,No disease,No disease,19.64,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+345,345,No disease,No disease,16.31,Unlikely to have heart disease,Held-out test row,Logistic Regression
+346,346,No disease,No disease,16.95,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+347,347,No disease,No disease,10.73,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+348,348,No disease,No disease,10.87,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+349,349,No disease,No disease,6.94,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+350,350,No disease,No disease,7.1,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+351,351,No disease,No disease,8.27,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+352,352,No disease,No disease,14.81,Unlikely to have heart disease,Held-out test row,Logistic Regression
+353,353,No disease,No disease,15.05,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+354,354,No disease,No disease,20.89,Unlikely to have heart disease,Held-out test row,Logistic Regression
+355,355,No disease,No disease,30.49,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+356,356,No disease,No disease,5.37,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+357,357,No disease,No disease,23.63,Unlikely to have heart disease,Held-out test row,Logistic Regression
+358,358,No disease,No disease,22.54,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+359,359,No disease,No disease,25.58,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+360,360,No disease,Disease,53.33,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+361,361,No disease,No disease,22.52,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+362,362,No disease,No disease,21.66,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+363,363,No disease,No disease,3.25,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+364,364,No disease,No disease,7.97,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+365,365,No disease,No disease,6.05,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+366,366,No disease,No disease,5.4,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+367,367,No disease,No disease,10.55,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+368,368,No disease,No disease,10.94,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+369,369,No disease,No disease,4.97,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+370,370,No disease,No disease,28.46,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+371,371,No disease,No disease,17.26,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+372,372,No disease,No disease,38.03,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+373,373,No disease,No disease,27.59,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+374,374,No disease,No disease,20.53,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+375,375,No disease,No disease,7.5,Unlikely to have heart disease,Held-out test row,Logistic Regression
+376,376,No disease,No disease,9.31,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+377,377,No disease,No disease,12.99,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+378,378,No disease,No disease,37,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+379,379,No disease,No disease,23.74,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+380,380,No disease,No disease,35.75,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+381,381,No disease,No disease,37.6,Unlikely to have heart disease,Held-out test row,Logistic Regression
+382,382,No disease,No disease,24.78,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+383,383,No disease,No disease,44.53,Unlikely to have heart disease,Held-out test row,Logistic Regression
+384,384,No disease,No disease,15.48,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+385,385,No disease,No disease,28.3,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+386,386,No disease,Disease,70.46,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+387,387,No disease,No disease,30.71,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+388,388,No disease,No disease,42.57,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+389,389,No disease,No disease,13.82,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+390,390,No disease,No disease,16.48,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+391,391,No disease,No disease,9.11,Unlikely to have heart disease,Held-out test row,Logistic Regression
+392,392,No disease,No disease,21.42,Unlikely to have heart disease,Held-out test row,Logistic Regression
+393,393,No disease,Disease,72.69,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+394,394,No disease,No disease,15.28,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+395,395,No disease,No disease,10.66,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+396,396,No disease,No disease,10.84,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+397,397,No disease,No disease,8.46,Unlikely to have heart disease,Held-out test row,Logistic Regression
+398,398,No disease,No disease,24.55,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+399,399,No disease,No disease,17.67,Unlikely to have heart disease,Held-out test row,Logistic Regression
+400,400,No disease,Disease,58.08,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+401,401,No disease,No disease,33.21,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+402,402,No disease,No disease,22.31,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+403,403,No disease,No disease,33.11,Unlikely to have heart disease,Held-out test row,Logistic Regression
+404,404,No disease,No disease,11.93,Unlikely to have heart disease,Held-out test row,Logistic Regression
+405,405,No disease,No disease,8.39,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+406,406,No disease,No disease,8.39,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+407,407,No disease,No disease,9.28,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+408,408,No disease,No disease,6.98,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+409,409,No disease,No disease,17,Unlikely to have heart disease,Held-out test row,Logistic Regression
+410,410,No disease,No disease,16.57,Unlikely to have heart disease,Held-out test row,Logistic Regression
+411,411,No disease,No disease,46.87,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+412,412,No disease,No disease,43.5,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+413,413,No disease,No disease,10.56,Unlikely to have heart disease,Held-out test row,Logistic Regression
+414,414,No disease,Disease,52.18,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+415,415,No disease,No disease,26.53,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+416,416,No disease,No disease,23.85,Unlikely to have heart disease,Held-out test row,Logistic Regression
+417,417,No disease,No disease,37.63,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+418,418,No disease,Disease,50.13,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+419,419,No disease,Disease,71.06,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+420,420,No disease,No disease,11.28,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+421,421,No disease,No disease,9.07,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+422,422,No disease,No disease,31.29,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+423,423,No disease,No disease,10.94,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+424,424,No disease,No disease,29.63,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+425,425,No disease,No disease,26.8,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+426,426,No disease,Disease,66.14,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+427,427,No disease,No disease,11,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+428,428,No disease,No disease,12.74,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+429,429,No disease,No disease,6.52,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+430,430,No disease,Disease,64.35,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+431,431,No disease,No disease,29.26,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+432,432,No disease,Disease,68.28,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+433,433,No disease,No disease,29.37,Unlikely to have heart disease,Held-out test row,Logistic Regression
+434,434,No disease,No disease,13.02,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+435,435,No disease,No disease,6.28,Unlikely to have heart disease,Held-out test row,Logistic Regression
+436,436,No disease,Disease,57.2,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+437,437,No disease,No disease,7.05,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+438,438,No disease,No disease,30.57,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+439,439,No disease,No disease,20.77,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+440,440,No disease,No disease,21.04,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+441,441,No disease,Disease,91.49,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+442,442,No disease,No disease,42.52,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+443,443,No disease,No disease,37.46,Unlikely to have heart disease,Held-out test row,Logistic Regression
+444,444,No disease,No disease,15.24,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+445,445,No disease,No disease,14.34,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+446,446,No disease,No disease,18.27,Unlikely to have heart disease,Held-out test row,Logistic Regression
+447,447,No disease,No disease,8.77,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+448,448,No disease,No disease,9.15,Unlikely to have heart disease,Held-out test row,Logistic Regression
+449,449,No disease,No disease,15.03,Unlikely to have heart disease,Held-out test row,Logistic Regression
+450,450,No disease,No disease,12.64,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+451,451,No disease,No disease,28.43,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+452,452,No disease,No disease,28.48,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+453,453,No disease,No disease,25.2,Unlikely to have heart disease,Held-out test row,Logistic Regression
+454,454,No disease,No disease,34.76,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+455,455,No disease,No disease,41.81,Unlikely to have heart disease,Held-out test row,Logistic Regression
+456,456,No disease,No disease,21.56,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+457,457,No disease,No disease,20.79,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+458,458,No disease,No disease,26.67,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+459,459,No disease,No disease,38.39,Unlikely to have heart disease,Held-out test row,Logistic Regression
+460,460,No disease,No disease,5.81,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+461,461,No disease,No disease,8.01,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+462,462,No disease,No disease,8.07,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+463,463,No disease,No disease,44.45,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+464,464,No disease,No disease,42.8,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+465,465,No disease,No disease,23.03,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+466,466,No disease,No disease,13.94,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+467,467,No disease,No disease,24.03,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+468,468,No disease,No disease,37.51,Unlikely to have heart disease,Held-out test row,Logistic Regression
+469,469,No disease,Disease,81.61,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+470,470,No disease,No disease,8.98,Unlikely to have heart disease,Held-out test row,Logistic Regression
+471,471,No disease,No disease,44.57,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+472,472,No disease,No disease,26.9,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+473,473,No disease,No disease,40.58,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+474,474,No disease,Disease,52.53,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+475,475,No disease,No disease,10.19,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+476,476,No disease,Disease,53.03,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+477,477,No disease,No disease,25.75,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+478,478,No disease,No disease,29.52,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+479,479,No disease,No disease,37.81,Unlikely to have heart disease,Held-out test row,Logistic Regression
+480,480,No disease,No disease,22.08,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+481,481,No disease,Disease,55.94,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+482,482,No disease,No disease,26.34,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+483,483,No disease,No disease,27.49,Unlikely to have heart disease,Held-out test row,Logistic Regression
+484,484,No disease,Disease,59.24,Likely to have heart disease,Held-out test row,Logistic Regression
+485,485,No disease,No disease,39.01,Unlikely to have heart disease,Held-out test row,Logistic Regression
+486,486,No disease,No disease,46.2,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+487,487,No disease,No disease,24.32,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+488,488,No disease,Disease,56.11,Likely to have heart disease,Held-out test row,Logistic Regression
+489,489,No disease,Disease,70.62,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+490,490,No disease,No disease,9.69,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+491,491,No disease,No disease,35.02,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+492,492,Disease,Disease,68.02,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+493,493,Disease,No disease,35.79,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+494,494,Disease,No disease,8.03,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+495,495,Disease,No disease,18.67,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+496,496,Disease,No disease,47.58,Unlikely to have heart disease,Held-out test row,Logistic Regression
+497,497,Disease,Disease,81.16,Likely to have heart disease,Held-out test row,Logistic Regression
+498,498,Disease,No disease,27.02,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+499,499,Disease,No disease,22.25,Unlikely to have heart disease,Held-out test row,Logistic Regression
+500,500,Disease,Disease,87.55,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+501,501,Disease,No disease,40.21,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+502,502,Disease,No disease,14.86,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+503,503,Disease,Disease,72.84,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+504,504,Disease,Disease,85.6,Likely to have heart disease,Held-out test row,Logistic Regression
+505,505,Disease,Disease,62.27,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+506,506,Disease,Disease,55.02,Likely to have heart disease,Held-out test row,Logistic Regression
+507,507,Disease,Disease,75.25,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+508,508,Disease,Disease,57.31,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+509,509,Disease,Disease,92.48,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+510,510,Disease,No disease,46.01,Unlikely to have heart disease,Held-out test row,Logistic Regression
+511,511,Disease,Disease,66.2,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+512,512,Disease,Disease,84.12,Likely to have heart disease,Held-out test row,Logistic Regression
+513,513,Disease,No disease,13.04,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+514,514,Disease,No disease,11.42,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+515,515,Disease,No disease,33.02,Unlikely to have heart disease,Held-out test row,Logistic Regression
+516,516,Disease,No disease,26.13,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+517,517,Disease,No disease,36.35,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+518,518,Disease,No disease,49.75,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+519,519,Disease,Disease,88.49,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+520,520,Disease,No disease,41.83,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+521,521,Disease,Disease,70.52,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+522,522,Disease,Disease,93.38,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+523,523,Disease,Disease,65.63,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+524,524,Disease,No disease,13.84,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+525,525,Disease,Disease,60.95,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+526,526,Disease,Disease,55.69,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+527,527,Disease,Disease,56.73,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+528,528,Disease,Disease,92.19,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+529,529,Disease,No disease,14.9,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+530,530,Disease,Disease,68.42,Likely to have heart disease,Held-out test row,Logistic Regression
+531,531,Disease,No disease,17.64,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+532,532,Disease,No disease,18.24,Unlikely to have heart disease,Held-out test row,Logistic Regression
+533,533,Disease,No disease,6.55,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+534,534,Disease,Disease,75.74,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+535,535,Disease,Disease,70.13,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+536,536,Disease,No disease,45.35,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+537,537,Disease,Disease,85.4,Likely to have heart disease,Held-out test row,Logistic Regression
+538,538,Disease,Disease,95.01,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+539,539,Disease,Disease,86.43,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+540,540,Disease,Disease,87.53,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+541,541,Disease,Disease,91.96,Likely to have heart disease,Held-out test row,Logistic Regression
+542,542,Disease,No disease,40,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+543,543,Disease,Disease,87.69,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+544,544,Disease,Disease,72.08,Likely to have heart disease,Held-out test row,Logistic Regression
+545,545,Disease,Disease,70.42,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+546,546,Disease,Disease,86.21,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+547,547,Disease,Disease,63.28,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+548,548,Disease,Disease,75.81,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+549,549,Disease,Disease,91.29,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+550,550,Disease,Disease,84.33,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+551,551,Disease,Disease,87.57,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+552,552,Disease,Disease,95.24,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+553,553,Disease,No disease,40.12,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+554,554,Disease,Disease,86.17,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+555,555,Disease,Disease,63.49,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+556,556,Disease,Disease,87.03,Likely to have heart disease,Held-out test row,Logistic Regression
+557,557,Disease,Disease,81.22,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+558,558,Disease,Disease,86.72,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+559,559,Disease,No disease,22.72,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+560,560,Disease,No disease,6.06,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+561,561,Disease,Disease,68.88,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+562,562,Disease,Disease,74.82,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+563,563,Disease,Disease,78.08,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+564,564,Disease,No disease,43.91,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+565,565,Disease,Disease,76.23,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+566,566,Disease,Disease,80.24,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+567,567,Disease,Disease,81.53,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+568,568,Disease,Disease,96.95,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+569,569,Disease,No disease,10.99,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+570,570,Disease,Disease,85.48,Likely to have heart disease,Held-out test row,Logistic Regression
+571,571,Disease,Disease,71.45,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+572,572,Disease,No disease,12.6,Unlikely to have heart disease,Held-out test row,Logistic Regression
+573,573,Disease,Disease,82.52,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+574,574,Disease,Disease,91.58,Likely to have heart disease,Held-out test row,Logistic Regression
+575,575,Disease,No disease,15.05,Unlikely to have heart disease,Held-out test row,Logistic Regression
+576,576,Disease,Disease,85.68,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+577,577,Disease,Disease,84.36,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+578,578,Disease,Disease,87.94,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+579,579,Disease,No disease,48.81,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+580,580,Disease,Disease,81.57,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+581,581,Disease,Disease,94.09,Likely to have heart disease,Held-out test row,Logistic Regression
+582,582,Disease,Disease,89.88,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+583,583,Disease,Disease,87.22,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+584,584,Disease,Disease,82.29,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+585,585,Disease,No disease,21.23,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+586,586,Disease,Disease,64.17,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+587,587,Disease,Disease,86.48,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+588,588,Disease,Disease,77.51,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+589,589,Disease,Disease,71.49,Likely to have heart disease,Held-out test row,Logistic Regression
+590,590,Disease,Disease,96.16,Likely to have heart disease,Held-out test row,Logistic Regression
+591,591,Disease,Disease,85.15,Likely to have heart disease,Held-out test row,Logistic Regression
+592,592,Disease,Disease,85.99,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+593,593,Disease,Disease,91.87,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+594,594,Disease,No disease,22.97,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+595,595,Disease,Disease,91.1,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+596,596,Disease,Disease,59.65,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+597,597,Disease,Disease,82.69,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+598,598,Disease,No disease,24.81,Unlikely to have heart disease,Held-out test row,Logistic Regression
+599,599,Disease,Disease,50.31,Likely to have heart disease,Held-out test row,Logistic Regression
+600,600,Disease,Disease,91.99,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+601,601,Disease,Disease,84.55,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+602,602,Disease,Disease,53.29,Likely to have heart disease,Held-out test row,Logistic Regression
+603,603,Disease,No disease,28.67,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+604,604,No disease,No disease,12.55,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+605,605,Disease,Disease,76.37,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+606,606,Disease,Disease,60.35,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+607,607,Disease,Disease,90.55,Likely to have heart disease,Held-out test row,Logistic Regression
+608,608,Disease,No disease,47.23,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+609,609,Disease,Disease,66.93,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+610,610,Disease,Disease,77.15,Likely to have heart disease,Held-out test row,Logistic Regression
+611,611,Disease,Disease,90.81,Likely to have heart disease,Held-out test row,Logistic Regression
+612,612,Disease,Disease,83.98,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+613,613,Disease,Disease,95.82,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+614,614,Disease,Disease,89.73,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+615,615,No disease,No disease,31.81,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+616,616,Disease,No disease,28.73,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+617,617,Disease,Disease,96.42,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+618,618,Disease,Disease,72.13,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+619,619,Disease,Disease,85.31,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+620,620,Disease,Disease,76.12,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+621,621,Disease,Disease,93.66,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+622,622,Disease,Disease,57.03,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+623,623,Disease,Disease,53.97,Likely to have heart disease,Held-out test row,Logistic Regression
+624,624,Disease,Disease,86.23,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+625,625,Disease,Disease,69.25,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+626,626,Disease,Disease,91.58,Likely to have heart disease,Held-out test row,Logistic Regression
+627,627,Disease,Disease,80.68,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+628,628,Disease,Disease,76.71,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+629,629,Disease,Disease,79.52,Likely to have heart disease,Held-out test row,Logistic Regression
+630,630,Disease,No disease,45.93,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+631,631,Disease,Disease,70.44,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+632,632,Disease,Disease,84.87,Likely to have heart disease,Held-out test row,Logistic Regression
+633,633,Disease,Disease,86.53,Likely to have heart disease,Held-out test row,Logistic Regression
+634,634,Disease,Disease,81.82,Likely to have heart disease,Held-out test row,Logistic Regression
+635,635,Disease,Disease,97.44,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+636,636,Disease,Disease,95.74,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+637,637,Disease,Disease,93.42,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+638,638,Disease,Disease,68.13,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+639,639,No disease,Disease,73.53,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+640,640,Disease,Disease,60.42,Likely to have heart disease,Held-out test row,Logistic Regression
+641,641,Disease,Disease,87.88,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+642,642,Disease,Disease,81.24,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+643,643,Disease,Disease,82.24,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+644,644,Disease,Disease,96.01,Likely to have heart disease,Held-out test row,Logistic Regression
+645,645,No disease,Disease,95.1,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+646,646,Disease,Disease,75.08,Likely to have heart disease,Held-out test row,Logistic Regression
+647,647,Disease,Disease,98.74,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+648,648,Disease,Disease,90.82,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+649,649,No disease,Disease,50.57,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+650,650,Disease,Disease,66.12,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+651,651,Disease,Disease,82.82,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+652,652,Disease,Disease,88.46,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+653,653,No disease,Disease,68.51,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+654,654,Disease,No disease,44.19,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+655,655,Disease,Disease,58.59,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+656,656,Disease,Disease,62.89,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+657,657,Disease,Disease,92.52,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+658,658,Disease,Disease,64.68,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+659,659,Disease,Disease,97.5,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+660,660,Disease,Disease,95.23,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+661,661,Disease,No disease,45.63,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+662,662,Disease,Disease,97.09,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+663,663,Disease,Disease,94.84,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+664,664,Disease,Disease,89.1,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+665,665,Disease,Disease,98.56,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+666,666,Disease,Disease,70.31,Likely to have heart disease,Held-out test row,Logistic Regression
+667,667,Disease,Disease,70.46,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+668,668,Disease,Disease,91.96,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+669,669,Disease,Disease,92.99,Likely to have heart disease,Held-out test row,Logistic Regression
+670,670,Disease,Disease,70.61,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+671,671,Disease,Disease,70.44,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+672,672,Disease,Disease,76.41,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+673,673,Disease,Disease,92.61,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+674,674,Disease,Disease,96.83,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+675,675,Disease,Disease,69.61,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+676,676,Disease,Disease,96.56,Likely to have heart disease,Held-out test row,Logistic Regression
+677,677,Disease,Disease,98.32,Likely to have heart disease,Held-out test row,Logistic Regression
+678,678,Disease,Disease,97.06,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+679,679,Disease,Disease,96.67,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+680,680,Disease,Disease,78.08,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+681,681,Disease,Disease,74.02,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+682,682,Disease,Disease,94.58,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+683,683,Disease,Disease,87,Likely to have heart disease,Held-out test row,Logistic Regression
+684,684,Disease,Disease,96.29,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+685,685,Disease,Disease,86.97,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+686,686,Disease,Disease,95.18,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+687,687,Disease,Disease,95.89,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+688,688,Disease,Disease,98.28,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+689,689,Disease,Disease,90.18,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+690,690,Disease,No disease,17.19,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+691,691,Disease,Disease,89.95,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+692,692,Disease,Disease,81.92,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+693,693,Disease,Disease,89.18,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+694,694,Disease,Disease,97.76,Likely to have heart disease,Held-out test row,Logistic Regression
+695,695,Disease,Disease,93.01,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+696,696,Disease,Disease,96.06,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+697,697,Disease,Disease,67.81,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+698,698,Disease,Disease,87.24,Likely to have heart disease,Held-out test row,Logistic Regression
+699,699,Disease,Disease,98.12,Likely to have heart disease,Held-out test row,Logistic Regression
+700,700,Disease,Disease,92.55,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+701,701,Disease,Disease,96.17,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+702,702,Disease,Disease,88.64,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+703,703,Disease,Disease,62.57,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+704,704,Disease,Disease,96.53,Likely to have heart disease,Held-out test row,Logistic Regression
+705,705,Disease,Disease,95.92,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+706,706,Disease,Disease,83.53,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+707,707,No disease,Disease,79.34,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+708,708,Disease,Disease,90.89,Likely to have heart disease,Held-out test row,Logistic Regression
+709,709,Disease,Disease,76.45,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+710,710,Disease,Disease,98.6,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+711,711,Disease,Disease,50.54,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+712,712,Disease,Disease,93.39,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+713,713,Disease,Disease,87.66,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+714,714,Disease,Disease,69.9,Likely to have heart disease,Held-out test row,Logistic Regression
+715,715,Disease,Disease,85.49,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+716,716,Disease,Disease,95.84,Likely to have heart disease,Held-out test row,Logistic Regression
+717,717,Disease,Disease,98.17,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+718,718,No disease,Disease,98.07,Likely to have heart disease,Held-out test row,Logistic Regression
+719,719,Disease,No disease,29.64,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+720,720,Disease,Disease,79.13,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+721,721,Disease,Disease,97.38,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+722,722,No disease,Disease,60.55,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+723,723,Disease,Disease,94.33,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+724,724,Disease,Disease,93.28,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+725,725,No disease,Disease,91.9,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+726,726,No disease,Disease,51.78,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+727,727,Disease,Disease,92.85,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+728,728,No disease,Disease,92.63,Likely to have heart disease,Held-out test row,Logistic Regression
+729,729,Disease,Disease,90.88,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+730,730,Disease,Disease,60.71,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+731,731,No disease,Disease,53.94,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+732,732,Disease,Disease,96.34,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+733,733,Disease,Disease,95.29,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+734,734,Disease,Disease,71.12,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+735,735,Disease,Disease,95.48,Likely to have heart disease,Held-out test row,Logistic Regression
+736,736,No disease,Disease,76.47,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+737,737,Disease,Disease,98.91,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+738,738,Disease,Disease,93.22,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+739,739,No disease,Disease,93.05,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+740,740,No disease,Disease,96.5,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+741,741,Disease,Disease,85.18,Likely to have heart disease,Held-out test row,Logistic Regression
+742,742,Disease,Disease,95.12,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+743,743,Disease,Disease,86.32,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+744,744,No disease,Disease,73.13,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+745,745,Disease,Disease,72.2,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+746,746,Disease,Disease,86.93,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+747,747,Disease,Disease,83.19,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+748,748,Disease,Disease,91.42,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+749,749,Disease,Disease,97.36,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+750,750,Disease,No disease,42.95,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+751,751,Disease,Disease,80.67,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+752,752,Disease,Disease,96.64,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+753,753,Disease,Disease,96.29,Likely to have heart disease,Held-out test row,Logistic Regression
+754,754,Disease,Disease,53.76,Likely to have heart disease,Held-out test row,Logistic Regression
+755,755,Disease,Disease,95.22,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+756,756,Disease,Disease,96.61,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+757,757,Disease,Disease,66.02,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+758,758,No disease,Disease,97.96,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+759,759,Disease,Disease,77.67,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+760,760,No disease,Disease,96.95,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+761,761,Disease,Disease,90.21,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+762,762,Disease,Disease,80.44,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+763,763,Disease,Disease,96.78,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+764,764,No disease,Disease,74.04,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+765,765,Disease,Disease,70,Likely to have heart disease,Held-out test row,Logistic Regression
+766,766,Disease,Disease,97.82,Likely to have heart disease,Held-out test row,Logistic Regression
+767,767,Disease,Disease,95.14,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+768,768,No disease,Disease,83.17,Likely to have heart disease,Held-out test row,Logistic Regression
+769,769,Disease,Disease,95.24,Likely to have heart disease,Held-out test row,Logistic Regression
+770,770,No disease,No disease,28.51,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+771,771,Disease,Disease,96.15,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+772,772,No disease,Disease,53.72,Likely to have heart disease,Held-out test row,Logistic Regression
+773,773,Disease,Disease,97.51,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+774,774,No disease,Disease,75.72,Likely to have heart disease,Held-out test row,Logistic Regression
+775,775,Disease,Disease,83.76,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+776,776,Disease,Disease,98.88,Likely to have heart disease,Held-out test row,Logistic Regression
+777,777,Disease,Disease,96.19,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+778,778,Disease,No disease,44.55,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+779,779,No disease,Disease,77.59,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+780,780,Disease,Disease,98.11,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+781,781,No disease,Disease,76.61,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+782,782,Disease,Disease,98.44,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+783,783,Disease,Disease,91.29,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+784,784,Disease,Disease,96.67,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+785,785,Disease,Disease,97.42,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+786,786,Disease,Disease,91.21,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+787,787,Disease,Disease,67.44,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+788,788,Disease,Disease,98.93,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+789,789,Disease,Disease,85.95,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+790,790,Disease,Disease,66.07,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+791,791,No disease,No disease,48.51,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+792,792,Disease,Disease,90.76,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+793,793,No disease,No disease,37.68,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+794,794,Disease,Disease,96.62,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+795,795,Disease,Disease,88.62,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+796,796,Disease,Disease,90.81,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+797,797,Disease,Disease,73.88,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+798,798,Disease,No disease,35.8,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+799,799,Disease,Disease,97.36,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+800,800,Disease,Disease,85.37,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+801,801,No disease,Disease,85.09,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+802,802,Disease,Disease,97.52,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+803,803,Disease,Disease,87.23,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+804,804,Disease,Disease,91.36,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+805,805,Disease,Disease,98.63,Likely to have heart disease,Held-out test row,Logistic Regression
+806,806,Disease,Disease,93.94,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+807,807,Disease,Disease,95.64,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+808,808,No disease,Disease,70.58,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+809,809,Disease,Disease,98.9,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+810,810,Disease,No disease,47.45,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+811,811,Disease,Disease,98.38,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+812,812,No disease,Disease,80.02,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+813,813,Disease,Disease,93.67,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+814,814,Disease,Disease,72.68,Likely to have heart disease,Held-out test row,Logistic Regression
+815,815,No disease,Disease,74.65,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+816,816,Disease,Disease,97.58,Likely to have heart disease,Held-out test row,Logistic Regression
+817,817,No disease,No disease,37.54,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+818,818,Disease,Disease,55.33,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+819,819,Disease,Disease,77.6,Likely to have heart disease,Held-out test row,Logistic Regression
+820,820,No disease,Disease,87.23,Likely to have heart disease,Held-out test row,Logistic Regression
+821,821,Disease,No disease,48.94,Unlikely to have heart disease,Held-out test row,Logistic Regression
+822,822,Disease,Disease,95.6,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+823,823,Disease,Disease,89.36,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+824,824,Disease,Disease,86.05,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+825,825,No disease,Disease,74.44,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+826,826,Disease,Disease,96.84,Likely to have heart disease,Held-out test row,Logistic Regression
+827,827,Disease,Disease,92.09,Likely to have heart disease,Held-out test row,Logistic Regression
+828,828,Disease,Disease,93.12,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+829,829,No disease,Disease,66.68,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+830,830,No disease,No disease,40.43,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+831,831,Disease,Disease,72.27,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+832,832,No disease,Disease,57.87,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+833,833,Disease,Disease,50,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+834,834,Disease,Disease,78.45,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+835,835,Disease,Disease,68.72,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+836,836,Disease,Disease,71.27,Likely to have heart disease,Held-out test row,Logistic Regression
+837,837,Disease,Disease,76.31,Likely to have heart disease,Held-out test row,Logistic Regression
+838,838,Disease,Disease,93.32,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+839,839,Disease,Disease,96.91,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+840,840,Disease,Disease,85.26,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+841,841,Disease,Disease,69.69,Likely to have heart disease,Held-out test row,Logistic Regression
+842,842,Disease,Disease,99.13,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+843,843,Disease,Disease,96.78,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+844,844,No disease,Disease,77.05,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+845,845,Disease,No disease,48.66,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+846,846,Disease,Disease,91.22,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+847,847,Disease,Disease,84.45,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+848,848,Disease,Disease,98.58,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+849,849,No disease,Disease,74.15,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+850,850,No disease,Disease,60.58,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+851,851,Disease,No disease,24.22,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+852,852,Disease,Disease,72.2,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+853,853,Disease,Disease,75.94,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+854,854,No disease,No disease,47.09,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+855,855,Disease,Disease,92.59,Likely to have heart disease,Held-out test row,Logistic Regression
+856,856,No disease,Disease,61.16,Likely to have heart disease,Held-out test row,Logistic Regression
+857,857,Disease,Disease,55.75,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+858,858,Disease,Disease,51.12,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+859,859,No disease,No disease,38.47,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+860,860,Disease,Disease,74.61,Likely to have heart disease,Held-out test row,Logistic Regression
+861,861,No disease,Disease,98.83,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+862,862,Disease,Disease,50.95,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+863,863,Disease,No disease,44.25,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+864,864,Disease,Disease,98.99,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+865,865,No disease,No disease,44.37,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+866,866,No disease,Disease,58.53,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+867,867,No disease,Disease,93.38,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+868,868,Disease,Disease,73.81,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+869,869,Disease,Disease,93.51,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+870,870,Disease,Disease,65.73,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+871,871,No disease,Disease,93.52,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+872,872,Disease,Disease,90.69,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+873,873,Disease,Disease,92.39,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+874,874,Disease,Disease,97.32,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+875,875,Disease,Disease,95.98,Likely to have heart disease,Held-out test row,Logistic Regression
+876,876,Disease,Disease,80.6,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+877,877,Disease,Disease,91.45,Likely to have heart disease,Held-out test row,Logistic Regression
+878,878,Disease,Disease,91.96,Likely to have heart disease,Held-out test row,Logistic Regression
+879,879,Disease,Disease,78.99,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+880,880,Disease,Disease,72.13,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+881,881,Disease,Disease,97.66,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+882,882,Disease,Disease,66.35,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+883,883,Disease,Disease,98.69,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+884,884,Disease,Disease,74.5,Likely to have heart disease,Held-out test row,Logistic Regression
+885,885,Disease,Disease,83.86,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+886,886,Disease,Disease,88.06,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+887,887,Disease,Disease,97.17,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+888,888,No disease,Disease,54.22,Likely to have heart disease,Held-out test row,Logistic Regression
+889,889,Disease,Disease,75.14,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+890,890,Disease,Disease,72.98,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+891,891,Disease,Disease,96.6,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+892,892,No disease,No disease,37.19,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+893,893,Disease,Disease,97.55,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+894,894,Disease,Disease,68.79,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+895,895,No disease,Disease,64.48,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+896,896,No disease,Disease,67.46,Likely to have heart disease,Held-out test row,Logistic Regression
+897,897,Disease,Disease,97.42,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+898,898,Disease,Disease,67.25,Likely to have heart disease,Held-out test row,Logistic Regression
+899,899,Disease,Disease,94.57,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+900,900,Disease,Disease,93.39,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+901,901,Disease,Disease,74.46,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+902,902,No disease,No disease,43.34,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+903,903,Disease,Disease,97.37,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+904,904,Disease,Disease,93.44,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+905,905,No disease,Disease,93.92,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+906,906,Disease,No disease,45.28,Unlikely to have heart disease,Held-out test row,Logistic Regression
+907,907,Disease,Disease,72.07,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+908,908,Disease,Disease,74.61,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+909,909,Disease,Disease,96.81,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+910,910,No disease,Disease,75.1,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+911,911,No disease,Disease,58.2,Likely to have heart disease,Held-out test row,Logistic Regression
+912,912,Disease,Disease,98.22,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+913,913,Disease,Disease,92.95,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+914,914,Disease,Disease,89.64,Likely to have heart disease,Held-out test row,Logistic Regression
+915,915,Disease,Disease,58.1,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+916,916,Disease,No disease,28.07,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+917,917,No disease,No disease,41.33,Unlikely to have heart disease,Training row (model trained on this row),Logistic Regression
+918,918,Disease,Disease,65.3,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
+919,919,No disease,Disease,69.16,Likely to have heart disease,Held-out test row,Logistic Regression
+920,920,Disease,Disease,87.38,Likely to have heart disease,Training row (model trained on this row),Logistic Regression
